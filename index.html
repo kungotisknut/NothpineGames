@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Northpine Games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="stars"></div>
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <svg class="ridge" id="ridge" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <nav>
+    <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 8 13h4l-6 9h7v6h6v-6h7l-6-9h4z" fill="#9fd8cc"/></svg>Northpine Games</a>
+    <ul><li><a href="#studio">Studio</a></li><li><a href="#news">News</a></li><li><a href="#projects">Projects</a></li></ul>
+  </nav>
+  <div class="hero-body" id="top">
+    <h1>Northpine <span>Games</span></h1>
+    <p>A one-person game studio in Sweden.</p>
+    <div class="cta"><a class="btn" href="#sign">Get updates</a><a class="btn ghost" href="#projects">Our projects</a></div>
+  </div>
+</header>
+
+<main>
+<section class="studio" id="studio"><div class="wrap">
+  <h2>A studio of one.</h2>
+  <p class="lead">Northpine Games is a solo studio in Sweden. I’m the founder, CEO and only developer. Small on purpose, so I can move fast and share the whole process openly.</p>
+  <div class="facts">
+    <div><h3>Built in Sweden</h3><p>Made from a home studio, with long winters as the creative backdrop.</p></div>
+    <div><h3>Built in the open</h3><p>Regular updates and honest progress for anyone who signs up.</p></div>
+    <div><h3>Independent</h3><p>No publisher, no investors. Every creative decision is mine to make and to answer for.</p></div>
+  </div>
+</div></section>
+
+<section id="news"><div class="wrap">
+  <h2>Devlog.</h2>
+  <div class="news">
+    <article><time datetime="2026-11-18">18 November 2026</time><h3>Studio update</h3><p>A look at what’s happening behind the scenes at Northpine.</p></article>
+    <article><time datetime="2026-10-02">2 October 2026</time><h3>Why a solo studio?</h3><p>Why I chose to build Northpine on my own, and how I keep the work sustainable.</p></article>
+    <article><time datetime="2026-08-21">21 August 2026</time><h3>Studio launched</h3><p>Northpine Games is official. This site is the first of many small steps.</p></article>
+  </div>
+</div></section>
+
+<section class="sign" id="sign"><div class="wrap">
+  <h2>Stay in the loop.</h2>
+  <p class="lead">Studio news and updates. No spam, unsubscribe any time.</p>
+  <form id="f" novalidate>
+    <input type="email" id="em" placeholder="you@example.com" aria-label="Email address" required>
+    <button class="btn" type="submit">Sign me up</button>
+  </form>
+  <div id="msg" role="status"></div>
+</div></section>
+</main>
+
+<div id="pv" hidden><section class="pv"><div class="wrap">
+  <a class="back" href="#top">Back to Northpine Games</a>
+  <h1>Ongoing projects</h1>
+  <p>Nothing to show yet. Our first project will be revealed on 5 May 2027.</p>
+  <div class="count" role="timer" aria-label="Time until the first project is revealed">
+    <div><b id="cd">000</b><span>days</span></div>
+    <div><b id="ch">00</b><span>hours</span></div>
+    <div><b id="cm">00</b><span>minutes</span></div>
+    <div><b id="cs">00</b><span>seconds</span></div>
+  </div>
+  <p id="done"></p>
+</div></section></div>
+<footer><div class="wrap"><span>© 2026 Northpine Games · Sweden</span><span>press@northpinegames.se</span></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
